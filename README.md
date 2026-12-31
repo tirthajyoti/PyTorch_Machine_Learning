@@ -23,3 +23,29 @@ Here is my Medium article on building a neural network using PyTorch step-by-ste
 
 ![five-step](https://raw.githubusercontent.com/tirthajyoti/PyTorch_Machine_Learning/master/images/five-step-process.png)
 
+
+## Run the notebooks
+
+Use Python 3.12 or 3.13 in a virtual environment. On Linux, install the
+CPU-only PyTorch wheel first to avoid large GPU runtime dependencies:
+
+```bash
+python -m pip install "torch==2.16.0" --index-url https://download.pytorch.org/whl/cpu
+python -m pip install -r requirements.txt
+python -m notebook
+```
+
+For GPU or other platforms, install the appropriate compatible PyTorch
+build using the [official instructions](https://pytorch.org/get-started/locally/).
+
+### Regression testing
+
+```bash
+python -m pip install -r requirements-dev.txt
+python -m pytest -q
+python scripts/run_notebooks.py
+```
+
+GitHub Actions runs all notebooks in fresh kernels on Python 3.12 and 3.13,
+checks numerical and model-training invariants, and uploads executed notebooks.
+No GPU or external dataset is required. See MODERNIZATION_REPORT.md.

@@ -1,9 +1,9 @@
-# Python 3.11/3.12. Install torch using its platform-specific instructions
-# if you need CUDA, ROCm or a particular CPU-only build.
-notebook
-ipykernel
-numpy
-pandas
-matplotlib
-scikit-learn
-torch
+# Python 3.12 and 3.13. For CPU-only Linux, install torch from
+# https://download.pytorch.org/whl/cpu before installing this file.
+torch>=2.16,<2.17
+numpy>=2.2,<3
+pandas>=2.2,<4
+matplotlib>=3.9,<4
+scikit-learn>=1.6,<2
+notebook>=7,<8
+ipykernel>=6.29,<8
