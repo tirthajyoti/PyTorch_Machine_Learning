@@ -1,0 +1,9 @@
+# Python 3.11/3.12. Install torch using its platform-specific instructions
+# if you need CUDA, ROCm or a particular CPU-only build.
+notebook
+ipykernel
+numpy
+pandas
+matplotlib
+scikit-learn
+torch
